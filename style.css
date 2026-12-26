@@ -1,0 +1,322 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf2;
+    color: #392719;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #8b4513;
+}
+
+nav a {
+    text-decoration: none;
+    color: #392719;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b56b35;
+}
+
+/* Hero section */
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(
+        135deg, #f5dfc4, #fffaf2
+    );
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.tagline {
+    color: #a15c29;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#home h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8b4513;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5e2e0c;
+}
+
+/* Common sections */
+
+.section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Menu */
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.menu-card {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-image {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.menu-card h3 {
+    margin-bottom: 10px;
+}
+
+.menu-card h4 {
+    color: #8b4513;
+    margin-top: 15px;
+}
+
+/* Contact */
+
+#contact {
+    background: #f5dfc4;
+}
+
+#contact p {
+    margin-bottom: 25px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #392719;
+    color: white;
+}
+
+/* Tablet devices */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 14px;
+    }
+
+    #home h1 {
+        font-size: 38px;
+    }
+
+    .section {
+        padding: 55px 5%;
+    }
+
+}
+
+/* Mobile devices */
+
+@media (max-width: 480px) {
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    #home {
+        min-height: 70vh;
+        padding: 25px 15px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 45px 20px;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+    .menu-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+}
+.menu-card {
+    cursor: pointer;
+}
+
+.menu-card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+/* Menu section improvements */
+
+.menu-description {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.menu-card {
+    background: white;
+    width: 280px;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.menu-info {
+    padding: 22px;
+}
+
+.menu-info h3 {
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.menu-info p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.menu-info h4 {
+    color: #8b4513;
+    font-size: 19px;
+}
+
+/* Better hero background */
+
+#home {
+    background:
+        linear-gradient(
+            rgba(40, 25, 15, 0.55),
+            rgba(40, 25, 15, 0.55)
+        ),
+        url("images/bakery-hero.jpg") center/cover no-repeat;
+    color: white;
+}
+
+#home .tagline {
+    color: #ffe0b2;
+}
+
+/* Responsive product cards */
+
+@media (max-width: 768px) {
+    .menu-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
